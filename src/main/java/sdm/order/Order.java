@@ -26,8 +26,5 @@ public class Order {
      *                              service has been set
      */
     public void fill(Warehouse warehouse) {
-        if (!warehouse.hasInventory(product)) {
-            mailService.send();
-        }
     }
 }
